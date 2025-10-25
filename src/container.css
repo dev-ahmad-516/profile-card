@@ -1,0 +1,23 @@
+/* container.css */
+
+.profile-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 5px solid #58a6ff;
+  border-radius: 18px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: black;
+  color: white;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.profile-container h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+.profile-container:hover {
+  box-shadow: 0 0 15px #58a6ff;
+  transform: translateY(-5px);
+  cursor: pointer;
+}
